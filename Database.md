@@ -1,6 +1,7 @@
-# Database
+## Summary
 Documentation for src/Database.php
 
+## Contents
 * [connect](#connect)
 * [getConnection](#getconnection)
 * [getLastInsertID](#getlastinsertid)
@@ -12,7 +13,7 @@ Documentation for src/Database.php
 * [updateRow](#updaterow)
 * [deleteRow](#deleterow)
 
-## Methods
+## Public Methods
 
 ### connect
 Supply connection information and get database connection object in return
