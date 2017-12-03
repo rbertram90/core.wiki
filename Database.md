@@ -2,8 +2,17 @@
 Documentation for src/Database.php
 
 * [connect](#connect)
-* [getConnection](#getConnection)
-
+* [getConnection](#getconnection)
+* [getLastInsertID](#getlastinsertid)
+* [query](#query)
+* [query](#query)
+* [query](#query)
+* [query](#query)
+* [query](#query)
+* [query](#query)
+* [query](#query)
+* [query](#query)
+* [query](#query)
 ## Methods
 
 ### connect
