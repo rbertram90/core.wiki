@@ -18,17 +18,17 @@ string method(void)
 ### getInt
 Get the value of a string integer variable
 ```php
-int getInt($key [, $default = 0])
+int getInt(string $key [, int $default = 0])
 ```
 
 ### getString
 Get the value of a string request variable
 ```php
-string getString($key [, $default = ''])
+string getString(string $key [, string $default = ''])
 ```
 
 ### getUrlParameter
 Get the value of an argument passed through the URL by index
 ```php
-string getUrlParameter(string $index [, $default = false])
+string getUrlParameter(string $index [, mixed $default = false])
 ```
