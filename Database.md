@@ -34,14 +34,14 @@ PDOStatement query(string $queryString)
 Select a single row from database as an associative array
 $columnsToSelect can be passed as an array or a string (e.g. '*')
 ```php
-array selectSingleRow(string $tableName, mixed $columnsToSelect, array $where, string $strOrderBy='', string $strLimit='')
+array selectSingleRow(string $tableName, mixed $columnsToSelect, array $where[, string $strOrderBy = '' [, string $strLimit='']])
 ```
 
 ### selectMultipleRows
 Select multiple rows from database as a multi-dimentional associative array
 $columnsToSelect can be passed as an array or a string (e.g. '*')
 ```php
-array selectMultipleRows(string $tableName, mixed $columnsToSelect, array $where, string $strOrderBy='', string $strLimit='')
+array selectMultipleRows(string $tableName, mixed $columnsToSelect, array $where, [string $strOrderBy = '' [, string $strLimit='']])
 ```
 
 ### countRows
@@ -53,17 +53,17 @@ int countRows(string $tableName, array $where='')
 ### insertRow
 Insert a new row into a database table
 ```php
-PDOStatement insertRow($tableName, $values)
+PDOStatement insertRow(string $tableName, array $values)
 ```
 
 ### updateRow
 Update existing row(s) in a database table
 ```php
-PDOStatement updateRow($tableName, $where, $values)
+PDOStatement updateRow(string $tableName, array $where, array $values)
 ```
 
 ### deleteRow
 Delete row(s) in a database table
 ```php
-PDOStatement deleteRow($tableName, $where)
+PDOStatement deleteRow(string $tableName, array $where)
 ```
