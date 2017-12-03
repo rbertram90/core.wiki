@@ -25,7 +25,7 @@ void set(string $name, mixed $value)
 ### addMessage
 Add a flash message to show to the user on next page view
 ```php
-void addMessage(string $message [, $type = 'info'])
+void addMessage(string $message [, string $type = 'info'])
 ```
 
 ### getMessage
