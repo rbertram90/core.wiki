@@ -7,8 +7,11 @@ Documentation for src/Request.php
  * [getString](#getstring)
  * [getUrlParameter](#geturlparameter)
 
-## Public Methods
+## Public Properties
+### isAjax
+Is this request initiated by ajax? Defaults to false
 
+## Public Methods
 ### method
 Get the request method (GET/POST)
 ```php
