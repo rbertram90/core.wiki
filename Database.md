@@ -1,0 +1,69 @@
+# Database
+Documentation for src/Database.php
+
+* [connect](#connect)
+* [getConnection](#getConnection)
+
+## Methods
+
+### connect
+Supply connection information and get database connection object in return
+```php
+PDO connect(string $server, string $name, string $user, string $password)
+```
+
+### getConnection
+Get the current database connection object - connect() must have already been called
+```php
+PDO getConnection()
+```
+
+### getLastInsertID
+Get the ID of the last insert into the database. _Note - has limited use as a public method as needs to be called within database transaction._
+```php
+int getLastInsertID()
+```
+
+### query
+Run a raw sql string - recommended to use the helper functions for simple queries and this for more complicated ones 
+```php
+PDOStatement query(string $queryString)
+```
+
+### selectSingleRow
+Select a single row from database as an associative array
+$columnsToSelect can be passed as an array or a string (e.g. '*')
+```php
+array selectSingleRow(string $tableName, mixed $columnsToSelect, array $where, string $strOrderBy='', string $strLimit='')
+```
+
+### selectMultipleRows
+Select multiple rows from database as a multi-dimentional associative array
+$columnsToSelect can be passed as an array or a string (e.g. '*')
+```php
+array selectMultipleRows(string $tableName, mixed $columnsToSelect, array $where, string $strOrderBy='', string $strLimit='')
+```
+
+### countRows
+Get a row count
+```php
+int countRows(string $tableName, array $where='')
+```
+
+### insertRow
+Insert a new row into a database table
+```php
+PDOStatement insertRow($tableName, $values)
+```
+
+### updateRow
+Update existing row(s) in a database table
+```php
+PDOStatement updateRow($tableName, $where, $values)
+```
+
+### deleteRow
+Delete row(s) in a database table
+```php
+PDOStatement deleteRow($tableName, $where)
+```
