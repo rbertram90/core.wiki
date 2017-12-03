@@ -52,7 +52,7 @@ void setBody(string $output)
 ### addScript
 Add a file to be included as a javascript file import (relative to public directory)
 ```php
-addScript(string $filePath)
+void addScript(string $filePath)
 ```
 
 ### addStylesheet
@@ -64,5 +64,5 @@ void addStylesheet($filePath)
 ### redirect
 Redirect elsewhere with optional message
 ```php
-redirect(string $location, [string $message = '' [, string $messageType = 'info']])
+void redirect(string $location, [string $message = '' [, string $messageType = 'info']])
 ```
