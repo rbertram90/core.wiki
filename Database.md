@@ -5,14 +5,13 @@ Documentation for src/Database.php
 * [getConnection](#getconnection)
 * [getLastInsertID](#getlastinsertid)
 * [query](#query)
-* [query](#query)
-* [query](#query)
-* [query](#query)
-* [query](#query)
-* [query](#query)
-* [query](#query)
-* [query](#query)
-* [query](#query)
+* [selectSingleRow](#selectsinglerow)
+* [selectMultipleRows](#selectmultiplerows)
+* [countRows](#countrows)
+* [insertRow](#insertrow)
+* [updateRow](#updaterow)
+* [deleteRow](#deleterow)
+
 ## Methods
 
 ### connect
