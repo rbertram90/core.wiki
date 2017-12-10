@@ -20,10 +20,10 @@ rbwebdesigns\core\model\ModelManager getInstance(string $databaseName)
 ## Public Methods
 ### get
 ```php
-get(string $model)
+mixed get(string $model)
 ```
 
 ### getDatabaseConnection
 ```php
-getDatabaseConnection()
+rbwebdesigns/core/Database getDatabaseConnection()
 ```
