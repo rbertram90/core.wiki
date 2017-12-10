@@ -17,7 +17,7 @@ Public Methods
 
 ## Constructor
 ```php
-new Request([array $options = array()])
+new Request([array $options = array()]);
 
 // Request requires following structure:
 //   index.php?p=controller&query=content/123
