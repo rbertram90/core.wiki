@@ -18,9 +18,11 @@ Public Methods
 ```php
 new Request([array $options = array()])
 
-// Request assumes pretty urls
-//   controller/content/123 => index.php?p=controller&query=content/123
-// Name of controller parameter can be changed (defaults to 'p')
+// Request requires following structure:
+//   index.php?p=controller&query=content/123
+// Likely to have been redirected from:
+//   /controller/content/123
+// Name of controller request parameter key can be changed (defaults to 'p')
 
 $options = [
     'controllerName' => 'p'
