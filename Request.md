@@ -2,10 +2,30 @@
 Documentation for src/Request.php
 
 ## Contents
+Constructor
+
+
+Public Properties
+* [isAjax](#isajax)
+
+Public Methods
  * [method](#method)
  * [getInt](#getint)
  * [getString](#getstring)
  * [getUrlParameter](#geturlparameter)
+
+## Constructor
+```php
+new Request([array $options = array()])
+
+// Request assumes pretty urls
+//   controller/content/123 => index.php?p=controller&query=content/123
+// Name of controller parameter can be changed (defaults to 'p')
+
+$options = [
+    'controllerName' => 'p'
+];
+```
 
 ## Public Properties
 ### isAjax
