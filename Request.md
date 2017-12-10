@@ -12,6 +12,7 @@ Public Methods
  * [method](#method)
  * [getInt](#getint)
  * [getString](#getstring)
+ * [getControllerName](#getcontrollername)
  * [getUrlParameter](#geturlparameter)
 
 ## Constructor
@@ -50,6 +51,12 @@ int getInt(string $key [, int $default = 0])
 Get the value of a string request variable
 ```php
 string getString(string $key [, string $default = ''])
+```
+
+### getControllerName
+Get the name of the controller to be used to handle request
+```php
+string getControllerName()
 ```
 
 ### getUrlParameter
