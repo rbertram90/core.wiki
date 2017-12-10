@@ -25,5 +25,5 @@ mixed get(string $model)
 
 ### getDatabaseConnection
 ```php
-rbwebdesigns/core/Database getDatabaseConnection()
+rbwebdesigns\core\Database getDatabaseConnection()
 ```
