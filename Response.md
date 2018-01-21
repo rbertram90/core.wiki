@@ -7,10 +7,12 @@ Documentation for src/Response.php
  * [write](#write)
  * [setTitle](#settitle)
  * [setDescription](#setdescription)
- * [setBody](#setBody)
+ * [setBody](#setbody)
+ * [writeBody](#writebody)
  * [addScript](#addscript)
  * [addStylesheet](#addstylesheet)
  * [redirect](#redirect)
+ * [addHeader](#addheader)
 
 ## Public Methods
 ### setVar
@@ -57,6 +59,12 @@ Manually set the raw response body output - useful for ajax requests that doen't
 void setBody(string $output)
 ```
 
+### writeBody
+Print the current body to screen
+```php
+void writeBody()
+```
+
 ### addScript
 Add a file to be included as a javascript file import (relative to public directory)
 ```php
@@ -73,4 +81,10 @@ void addStylesheet($filePath)
 Redirect elsewhere with optional message
 ```php
 void redirect(string $location, [string $message = '' [, string $messageType = 'info']])
+```
+
+### addHeader
+Add a header to the response
+```php
+void addHeader(string $name, string $value)
 ```
