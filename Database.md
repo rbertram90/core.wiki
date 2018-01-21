@@ -75,15 +75,15 @@ int countRows(string $tableName, array $where='')
 ```
 
 ### insertRow
-Insert a new row into a database table
+Insert a new row into a database table. Returns true if successful, false otherwise
 ```php
-PDOStatement insertRow(string $tableName, array $values)
+bool insertRow(string $tableName, array $values)
 ```
 
 ### updateRow
-Update existing row(s) in a database table
+Update existing row(s) in a database table. Returns true if successful, false otherwise
 ```php
-PDOStatement updateRow(string $tableName, array $where, array $values)
+bool updateRow(string $tableName, array $where, array $values)
 ```
 
 ### deleteRow
