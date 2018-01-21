@@ -6,8 +6,10 @@ Documentation for src/Database.php
 * [getConnection](#getconnection)
 * [getLastInsertID](#getlastinsertid)
 * [query](#query)
+* [runPreparedStatement](#runpreparedstatement)
 * [selectSingleRow](#selectsinglerow)
 * [selectMultipleRows](#selectmultiplerows)
+* [selectAllRows](#selectallrows)
 * [countRows](#countrows)
 * [insertRow](#insertrow)
 * [updateRow](#updaterow)
@@ -39,6 +41,13 @@ Run a raw sql string - recommended to use the helper functions for simple querie
 PDOStatement query(string $queryString)
 ```
 
+### runPreparedStatement
+Run prepared statement SQL (that is already formatted with placeholders) with $values to pass through.
+Returns the result of the execution
+```php
+PDOStatement runPreparedStatement(string $queryString, array $values)
+```
+
 ### selectSingleRow
 Select a single row from database as an associative array
 $columnsToSelect can be passed as an array or a string (e.g. '*')
@@ -51,6 +60,12 @@ Select multiple rows from database as a multi-dimentional associative array
 $columnsToSelect can be passed as an array or a string (e.g. '*')
 ```php
 array selectMultipleRows(string $tableName, mixed $columnsToSelect, array $where, [string $strOrderBy = '' [, string $strLimit='']])
+```
+
+### selectAllRows
+Shorthand method for selecting all rows in a table
+```php
+array selectAllRows(string $tableName, mixed $columnsToSelect, [string $strOrderBy = ''])
 ```
 
 ### countRows
