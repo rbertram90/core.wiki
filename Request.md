@@ -11,6 +11,7 @@ Public Properties
 Public Methods
  * [method](#method)
  * [getInt](#getint)
+ * [getFloat](#getfloat)
  * [getString](#getstring)
  * [getControllerName](#getcontrollername)
  * [getUrlParameter](#geturlparameter)
@@ -42,13 +43,19 @@ string method(void)
 ```
 
 ### getInt
-Get the value of a string integer variable
+Get sanitized value of a integer request variable
 ```php
 int getInt(string $key [, int $default = 0])
 ```
 
+### getFloat
+Get sanitized value of a float request variable
+```php
+int getFloat(string $key [, int $default = 0.0])
+```
+
 ### getString
-Get the value of a string request variable
+Get sanitized value of a string request variable
 ```php
 string getString(string $key [, string $default = ''])
 ```
