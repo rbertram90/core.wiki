@@ -51,7 +51,7 @@ int getInt(string $key [, int $default = 0])
 ### getFloat
 Get sanitized value of a float request variable
 ```php
-int getFloat(string $key [, int $default = 0.0])
+int getFloat(string $key [, float $default = 0.0])
 ```
 
 ### getString
