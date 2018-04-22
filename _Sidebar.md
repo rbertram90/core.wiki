@@ -4,6 +4,6 @@
    * [Response](/rbertram90/core/wiki/Response)
    * [Session](/rbertram90/core/wiki/Session)
    * [Database](/rbertram90/core/wiki/Database)
-   * [JSONHelper](/rbertram90/core/wiki/JSONHelper)
+   * [JSONHelper](/rbertram90/core/wiki/JSON-Helper)
    * Model
      * [ModelManager](/rbertram90/core/wiki/ModelManager)
