@@ -95,6 +95,8 @@ string addFields([$print = false])
 > HTML id to add to field and label
 * **label**
 > Label text
+* **required**
+> Is the field mandatory?
 * **options** (dropdown)
 > Values to add to dropdown (associative array) keys are option values
 
@@ -114,6 +116,7 @@ string addFields([$print = false])
 * label
 * start
 * end
+* required
 
 **dropdown**
 * before
@@ -122,6 +125,7 @@ string addFields([$print = false])
 * id
 * label
 * options
+* required
 
 **text**
 * before
@@ -129,3 +133,20 @@ string addFields([$print = false])
 * placeholder
 * id
 * label
+* required
+
+**password**
+* before
+* after
+* placeholder
+* id
+* label
+* required
+
+**long text**
+* before
+* after
+* placeholder
+* id
+* label
+* required
