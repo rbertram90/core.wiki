@@ -5,5 +5,6 @@
    * [Session](/rbertram90/core/wiki/Session)
    * [Database](/rbertram90/core/wiki/Database)
    * [JSONHelper](/rbertram90/core/wiki/JSON-Helper)
+   * [Form](/rbertram90/core/wiki/Form)
    * Model
      * [ModelManager](/rbertram90/core/wiki/ModelManager)
