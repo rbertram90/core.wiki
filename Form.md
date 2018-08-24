@@ -49,7 +49,7 @@ string submit()
 ```
 
 ## Public Methods
-### getAttribute
+### setFieldValues
 Set the values all fields from either an Array or Request object
 ```php
 Form setFieldValues(mixed $values)
