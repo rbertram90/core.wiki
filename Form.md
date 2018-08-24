@@ -3,7 +3,7 @@ Documentation for src/Form.php
 
 This class is abstract class ready to be extended, it provides a structure for creating HTML forms. Fields are defined using arrays, options for each field type are explained below.
 
-The Form class provides abstract methods for submit and validate which will be implemented on a form-by-form basis. Before either the submit and validate methods are called [setFieldValues](#setFieldValues) should be run.
+The Form class provides abstract methods for submit and validate which will be implemented on a form-by-form basis. Before either the [submit](#submit) and [validate](#validate) methods are called [setFieldValues](#setfieldvalues) should be run.
 
 ## Contents
 
