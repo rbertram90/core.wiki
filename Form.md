@@ -29,6 +29,9 @@ Message from failed validation
 ### isValid: bool
 Result of running the validation method
 
+### showErrors: bool = true
+Flag to disable the error messages
+
 ### submitLabel:string = Submit
 Text to show on the form submit button
 
@@ -36,16 +39,22 @@ Text to show on the form submit button
 ### validate
 Check if the form data is valid
 ```php
-string validate(Request $request)
+string validate()
 ```
 
 ### submit
 Process the form
 ```php
-string submit(Request $request)
+string submit()
 ```
 
 ## Public Methods
+### getAttribute
+Set the values all fields from either an Array or Request object
+```php
+Form setFieldValues(mixed $values)
+```
+
 ### getAttribute
 Get the value of a form attribute
 ```php
