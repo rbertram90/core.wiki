@@ -8,3 +8,4 @@
    * [Form](/rbertram90/core/wiki/Form)
    * Model
      * [ModelManager](/rbertram90/core/wiki/ModelManager)
+     * [RBFactory](/rbertram90/core/wiki/RBFactory)
